@@ -2,7 +2,7 @@ id: keymote_usb
 sourcecode:
     type: git
     location:
-        origin: https://github.com/fidian/flipper-hid-app.git
+        origin: https://github.com/fidian/keymote.git
         commit_sha: bf43f54dcc85f3a9fecf8e554536ce195bbe341f
 description: "@README.md"
 changelog: "@CHANGELOG.md"
